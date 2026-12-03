@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.02-sd362d397",
-  "generatedAt": "2026-12-02T20:54:31Z",
+  "dataVersion": "2026.12.03-sdbe2f132",
+  "generatedAt": "2026-12-03T20:55:53Z",
   "currentRegulation": "M-D",
   "nextRegulation": null,
-  "sha256": "12069b3b0ff94975ecc5aef30e85c186ff638d58d8c2c7f5498b88bd1851ae06",
+  "sha256": "0f32e71a897b50631e0b1be623a614b0fadac48818fc595a409bd76534696e88",
   "bytes": 853375,
   "file": "champions_data.json",
   "regulations": [
@@ -34,7 +34,7 @@
     }
   ],
   "source": {
-    "commit": "362d3972f02ecc7a1cf69de7d4415e37754202df",
-    "commitDate": "2026-12-02"
+    "commit": "be2f1329e2a49a438a009ec139551f43f518935a",
+    "commitDate": "2026-12-03"
   }
 }

@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "dataVersion": "2026.12.10-sdc554f80",
-  "generatedAt": "2026-12-10T20:17:47Z",
+  "dataVersion": "2026.12.22-sd74a9e01",
+  "generatedAt": "2026-12-22T01:09:17Z",
   "currentRegulation": "M-D",
   "nextRegulation": null,
-  "sha256": "227da90564ac2431eb6e9682c8e45a32ed61783196807d2383a9b8e6e5e18fcf",
-  "bytes": 853374,
+  "sha256": "5623eec38e880c5340065acd44e365499bee374813f3b149ca2ba9d767ce65a0",
+  "bytes": 846255,
   "file": "champions_data.json",
   "regulations": [
     {
@@ -23,8 +23,8 @@
     {
       "id": "M-C",
       "provisional": false,
-      "verification": "COMMUNITY_SOURCE",
-      "teamSelectable": 377
+      "verification": "PENDING_VERIFICATION",
+      "teamSelectable": null
     },
     {
       "id": "M-D",
@@ -34,7 +34,7 @@
     }
   ],
   "source": {
-    "commit": "c554f804259b7fd460bc9f67e12f9a111b33f393",
-    "commitDate": "2026-12-10"
+    "commit": "74a9e01ef58fcef28058118cd5a6c46ee94af934",
+    "commitDate": "2026-12-21"
   }
 }
